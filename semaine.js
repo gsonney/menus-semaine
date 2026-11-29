@@ -8,60 +8,52 @@
 //  langues, ex. un prénom), soit { fr: "…", pt: "…" }.
 // ============================================================
 window.SEMAINE = {
-  debut: "2026-11-23", // date du lundi (AAAA-MM-JJ)
+  debut: "2026-11-30", // date du lundi (AAAA-MM-JJ)
   jours: [
     { // Lundi
-      programme: [{ fr: "Isa sortie", pt: "Isa sai" }],
       soir: [
-        { fr: "Pâtes sauce tomate", pt: "Massa com molho de tomate" },
-        { fr: "Brocoli", pt: "Brócolos" },
+        { fr: "Fondue chinoise", pt: "Fondue chinesa" },
+        { fr: "Riz", pt: "Arroz" },
       ],
     },
     { // Mardi
-      soir: [{ fr: "Risotto betterave", pt: "Risotto de beterraba" }],
+      soir: [
+        { fr: "Risotto aux morilles", pt: "Risotto de morchelas" },
+        { fr: "Choux de Bruxelles", pt: "Couves de Bruxelas" },
+      ],
     },
     { // Mercredi
-      programme: ["TESED"],
-      soir: [
-        "Ramen",
-        { fr: "Œuf", pt: "Ovo" },
-        { fr: "Brocoli", pt: "Brócolos" },
-      ],
-      notes: [{ fr: "Penser aux lentilles !", pt: "Não esquecer as lentilhas!" }],
+      programme: ["Myriam ?"],
+      soir: [{ fr: "Restes", pt: "Restos" }],
     },
     { // Jeudi
       soir: [
-        { fr: "Riz complet", pt: "Arroz integral" },
-        { fr: "Chou", pt: "Couve" },
-        { fr: "Carottes", pt: "Cenouras" },
-        { fr: "Curcuma", pt: "Açafrão-da-terra" },
-      ],
-      notes: [
-        { fr: "Griller graines de moutarde et gingembre", pt: "Tostar sementes de mostarda e gengibre" },
-        { fr: "→ ajouter chou et carottes", pt: "→ juntar a couve e as cenouras" },
-        { fr: "→ riz : 3× son volume d'eau", pt: "→ arroz: 3× o volume de água" },
+        { fr: "Blancs de poulet à la moutarde", pt: "Peitos de frango com mostarda" },
+        { fr: "Panais au four", pt: "Cherovia no forno" },
+        { fr: "Carottes au four", pt: "Cenouras no forno" },
       ],
     },
     { // Vendredi
       soir: [
-        { fr: "Daurade", pt: "Dourada" },
-        { fr: "Courge", pt: "Abóbora" },
-        { fr: "Riz", pt: "Arroz" },
-        { fr: "Choux de Bruxelles", pt: "Couves de Bruxelas" },
+        "Bacalhau",
+        { fr: "Pommes de terre", pt: "Batata" },
+        { fr: "Poireau", pt: "Alho-francês" },
+        { fr: "Navet / fanes ?", pt: "Nabo / grelos ?" },
       ],
     },
     { // Samedi
-      programme: ["Luisa"],
-      midi: [
-        { fr: "Lentilles", pt: "Lentilhas" },
-        { fr: "Poireau", pt: "Alho-francês" },
-        { fr: "Riz", pt: "Arroz" },
-        { fr: "Navet", pt: "Nabo" },
+      programme: [
+        { fr: "Gael travail", pt: "Gael trabalha" },
+        { fr: "Gael sapin", pt: "Gael árvore de Natal" },
       ],
-      soir: [{ fr: "Restes", pt: "Restos" }],
     },
     { // Dimanche
-      programme: ["Pedro", { fr: "Marché de Noël ?", pt: "Mercado de Natal?" }],
+      programme: ["Laetitia"],
+      soir: [
+        { fr: "Filet mignon", pt: "Lombinho" },
+        { fr: "Riz", pt: "Arroz" },
+        { fr: "Chou", pt: "Couve" },
+      ],
     },
   ],
 };

@@ -16,7 +16,5 @@ L'opérateur envoie une photo du tableau de la semaine (colonnes 2a…6a, S, D =
 
 ## Publication
 
-Les API GitHub qui créent des commits signés (GraphQL `createCommitOnBranch`, REST
-« contents ») sont bloquées depuis les sessions cloud. Pour un commit « Verified » :
-pousser une branche, ouvrir une PR, l'opérateur fusionne en « Squash and merge ».
-(Choix définitif PR ou push direct sur `main` : en attente de l'opérateur.)
+Push direct sur `main` (choix de l'opérateur : publication immédiate sur GitHub Pages,
+sans badge « Verified »). Message de commit en français.
