@@ -28,9 +28,18 @@ window.SEMAINE = {
     },
     { // Jeudi
       soir: [
-        { fr: "Blancs de poulet à la moutarde", pt: "Peitos de frango com mostarda" },
+        { fr: "Blancs de poulet moutarde-miel au four", pt: "Peitos de frango com mostarda e mel no forno" },
         { fr: "Panais au four", pt: "Cherovia no forno" },
         { fr: "Carottes au four", pt: "Cenouras no forno" },
+        { fr: "Riz", pt: "Arroz" },
+      ],
+      notes: [
+        { fr: "Four 200 °C. Panais + carottes en bâtonnets, huile, miel, thym : 35–40 min, retourner à mi-cuisson",
+          pt: "Forno a 200 °C. Cherovia + cenouras aos palitos, azeite, mel, tomilho: 35–40 min, virar a meio" },
+        { fr: "Poulet : badigeonner moutarde (Dijon + ancienne), miel, huile ; poser sur la plaque les 20 dernières min",
+          pt: "Frango: pincelar com mostarda (Dijon + antiga), mel e azeite; pôr no tabuleiro nos últimos 20 min" },
+        { fr: "Lancer le riz 20 min avant la fin. Repos du poulet 5 min avant de servir",
+          pt: "Pôr o arroz 20 min antes do fim. Deixar o frango repousar 5 min antes de servir" },
       ],
     },
     { // Vendredi
