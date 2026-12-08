@@ -38,6 +38,18 @@ window.SEMAINE = {
       soir: [{ fr: "Pâtes ?", pt: "Massa?" }],
     },
     { // Samedi
+      soir: [
+        { fr: "Curry rouge thaï à la courge et au poulet", pt: "Caril vermelho tailandês com abóbora e frango" },
+        { fr: "Riz jasmin", pt: "Arroz jasmim" },
+      ],
+      notes: [
+        { fr: "Revenir oignon, ail, gingembre + 2 c. à s. de pâte de curry rouge, 1 min",
+          pt: "Refogar cebola, alho, gengibre + 2 c. sopa de pasta de caril vermelho, 1 min" },
+        { fr: "Dorer le poulet en morceaux, ajouter courge en cubes + 4 dl lait de coco + 1 dl d'eau : 20 min à feu doux",
+          pt: "Alourar o frango aos pedaços, juntar abóbora aos cubos + 4 dl de leite de coco + 1 dl de água: 20 min em lume brando" },
+        { fr: "Finir avec sauce poisson, jus de citron vert, basilic thaï ou coriandre",
+          pt: "Terminar com molho de peixe, sumo de lima, manjericão tailandês ou coentros" },
+      ],
     },
     { // Dimanche
       programme: [{ fr: "Laura et Gael", pt: "Laura e Gael" }],
